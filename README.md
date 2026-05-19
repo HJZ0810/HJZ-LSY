@@ -1,37 +1,57 @@
+
+
+
 # 数据结构课设
 
 #### 介绍
-用于大一的C语言数据结构题目代码与解析，包含文档
+
+本项目是一个用于大一数据结构课程设计的C语言程序集合，包含了经典数据结构算法的实现与详细解析。适合作为数据结构学习的参考资料，帮助初学者理解基本数据结构的原理与实现方法。
 
 #### 软件架构
-软件架构说明
 
+本项目采用模块化设计，按知识点分类组织代码文件，每个算法都有对应的测试用例和详细注释。
+
+主要包含内容：
+- 线性表（顺序表、链表）
+- 栈与队列
+- 树与二叉树
+- 图
+- 查找与排序算法
 
 #### 安装教程
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+1.  准备C语言编译环境（如GCC、Dev-C++、VC++6.0等）
+2.  将项目文件克隆到本地
+3.  使用IDE打开对应的C源文件，或在命令行编译运行
+
+在Linux/Mac环境下编译：
+```bash
+gcc -o program source.c
+./program
+```
+
+在Windows环境下：
+- 使用Dev-C++打开.c文件，按F9编译运行
+- 或使用VC++6.0新建项目加入源文件
 
 #### 使用说明
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+1.  根据需要选择对应的数据结构和算法文件
+2.  阅读代码中的注释理解算法思路
+3.  修改测试数据验证算法正确性
+4.  可以参考文档目录下的详细分析
 
 #### 参与贡献
 
 1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
+2.  新建 Feature_xxx 分支
 3.  提交代码
-4.  新建 Pull Request
+4.  发起 Pull Request
 
+#### 联系方式
 
-#### 特技
+- Gitee：https://gitee.com/hjz0810/data-structure-course-design
 
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+---
+
+*本项目仅供学习参考，欢迎star和fork！*
