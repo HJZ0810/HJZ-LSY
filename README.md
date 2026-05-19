@@ -27,7 +27,7 @@
 #### 联系方式
 
 - CSDN：https://blog.csdn.net/hjz0810
-- 抖音：65178267913
+- 抖音：65178267913，，https://www.douyin.com/user/self?from_tab_name=main&showSubTab=video&showTab=post
 ---
 
 *本项目仅供学习参考，欢迎star和fork！*
